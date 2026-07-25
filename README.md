@@ -1,6 +1,6 @@
 # pr-practice
 
-A tiny toy project used to practice submiting pull requests on GitHub.
+A tiny toy project used to practice submitting pull requests on GitHub.
 
 ## What it does
 
